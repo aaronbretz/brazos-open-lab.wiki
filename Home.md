@@ -58,5 +58,5 @@ So that your index.html file looks like this:
 
 Go ahead and save your index.html file, return to your browser and refresh [http://localhost:8080/brazos/index.html](http://localhost:8080/brazos/index.html). You should see a blank table with no columns. Before we add columns, read through the explanation for each of the options added to the `<bz-table>` control.
 
-* tabledata="events" : the table will be bound to an array of json objects, which will be returned from a boundary event, which we will create shortly.
-*
+* `tabledata="events"` : the table will be bound to an array of JSON objects, which will be returned from a boundary event, which we will create shortly.
+* `global-search="false"` : this argument specifies whether to include a search bar to filter results by. Simply change to `global-search="true"` to enable the search bar.
