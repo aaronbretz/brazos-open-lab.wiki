@@ -22,3 +22,5 @@
 5) Open web browser and go [http://localhost:8080/brazos/index.html](http://localhost:8080/brazos/index.html)
 
 6) Validate you have a webpage that looks similar to the image below
+
+Continue to [Part 2](https://github.com/aaronbretz/brazos-open-lab/wiki/Part-2)
