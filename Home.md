@@ -64,18 +64,18 @@ Go ahead and save your index.html file, return to your browser and refresh [http
 
 Next, lets add the following columns to the table:
 ``` HTML
-        <bz-table  tabledata="events" global-search="false" show-pagination="true">
-            <bz-column title="Location">
-                <span></span>
-            </bz-column>
-            <bz-column title="Date" sort="date">
-                <span></span>
-            </bz-column>
-            <bz-column title="Venue Name">
-                <span></span>
-            </bz-column>
-            <bz-column title="Tickets">
-                <span><a target="_blank"><i class="fa fa-ticket" aria-hidden="true"></i></a></span>
-            </bz-column>
-        </bz-table>
+<bz-table  tabledata="events" global-search="false" show-pagination="true">
+    <bz-column title="Location">
+         <span></span>
+    </bz-column>
+    <bz-column title="Date" sort="date">
+         <span></span>
+    </bz-column>
+    <bz-column title="Venue Name">
+         <span></span>
+    </bz-column>
+    <bz-column title="Tickets">
+        <span><a target="_blank"><i class="fa fa-ticket" aria-hidden="true"></i></a></span>
+    </bz-column>
+</bz-table>
 ```
