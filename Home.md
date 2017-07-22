@@ -37,7 +37,7 @@ BrazosOpen was designed to be process engine agnostic, meaning it can be used on
 First we will add our table with some standard row/column formatting around it. Paste the following line at the after the the opening `<bz-template>` tag
 
 `<bz-row>`
-    <bz-table  tabledata="events" global-search="false" show-pagination="false">
-    </bz-table>
+    `<bz-table  tabledata="events" global-search="false" show-pagination="false">`
+    `</bz-table>`
 `</bz-row>`
 
