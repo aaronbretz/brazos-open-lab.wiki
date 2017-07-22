@@ -75,7 +75,10 @@ Next, lets add the following columns to the table:
          <span></span>
     </bz-column>
     <bz-column title="Tickets">
-        <span><a target="_blank"><i class="fa fa-ticket" aria-hidden="true"></i></a></span>
+        <span><a target="_blank">Tickets</a></span>
     </bz-column>
 </bz-table>
 ```
+
+Save index.html, refresh your web browser, and verify that you now have 4 columns on the empty table.
+
