@@ -34,7 +34,7 @@ BrazosOpen was designed to be process engine agnostic, meaning it can be used on
 ## Part 2: Build interface to display a band's tour dates and locations
 
 ### <bz-table>
-First we will add our table with some standard row/column formatting around it. Paste the following line at the after the the opening ``` HTML <bz-template>``` tag
+First we will add our table with some standard row/column formatting around it. Paste the following line at the after the the opening ```HTML <bz-template>``` tag
 
 ``` HTML
 <bz-row>
