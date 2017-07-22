@@ -18,5 +18,9 @@ BrazosOpen was designed to be process engine agnostic, meaning it can be used on
 
 ```abretz-2:~ abretz$ git clone https://github.com/aaronbretz/brazos-open-lab```
 
+3) Deploy the application to localhost
+
+```abretz-2:~ abretz$ mvn clean install spring-boot:run```
+
 
 
