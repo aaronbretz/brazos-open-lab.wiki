@@ -5,9 +5,9 @@ BrazosOpen is an Open Source UI framework built on Angular JS v1.?.? The look an
 
 BrazosOpen was designed to be process engine agnostic, meaning it can be used on open source BPM platforms such as Camunda and Activiti, as well as enterprise IBM BPM. In addition to the process-centric applications, BrazosOpen can be used for utility web services that can live outside your BPM environment, perhaps a BPM dashboard or customer facing interface that would need to be accessed outside the firewall. This lab is meant to equip you with the tools and understanding to achieve the latter use case (BUI outside BPM).
 
-#Instructions
+# Instructions
 
-##Part 1: Install all dependencies and validate app deployment.
+## Part 1: Install all dependencies and validate app deployment.
 
 1) If you haven't done so already, open your terminal or command line interface, and navigate to your root directory
 ```abretz-2:~ abretz$ cd ~/```
