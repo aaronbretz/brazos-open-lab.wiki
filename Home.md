@@ -18,9 +18,12 @@ BrazosOpen was designed to be process engine agnostic, meaning it can be used on
 
 ```abretz-2:~ abretz$ git clone https://github.com/aaronbretz/brazos-open-lab```
 
-3) Deploy the application to localhost
+3) Navigate to the project directory
+
+```cd brazos-open/driven-2017```
+
+4) Deploy the application to localhost
 
 ```abretz-2:~ abretz$ mvn clean install spring-boot:run```
 
-
-
+5) Open web browser and go [http://localhost:8080/brazos/index.html](http://localhost:8080/brazos/index.html)
