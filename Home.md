@@ -10,9 +10,11 @@ BrazosOpen was designed to be process engine agnostic, meaning it can be used on
 ## Part 1: Install all dependencies and validate app deployment.
 
 1) If you haven't done so already, open your terminal or command line interface, and navigate to your root directory
-```abretz-2:~ abretz$ cd ~/```
+
+```cd ~/```
 2) Clone this project locally
-```git clone https://github.com/aaronbretz/brazos-open-lab```
+
+```abretz-2:~ abretz$ git clone https://github.com/aaronbretz/brazos-open-lab```
 
 
 
