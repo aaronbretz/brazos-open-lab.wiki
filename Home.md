@@ -42,4 +42,17 @@ First we will add our table with some standard row/column formatting around it. 
     </bz-table>
 </bz-row>
 ```
+So that your index.html file looks like this:
+
+``` HTML
+<bz-template bz-title="BrazosOpen"
+             bz-subtitle="Driven 2017 Lab"
+             override-content="bz-template-content.html"
+             alerts="alerts" close-alert='closeAlert'>
+    <bz-row>
+        <bz-table  tabledata="events" global-search="false" show-pagination="false">
+        </bz-table>
+    </bz-row>
+</bz-template>
+```
 
