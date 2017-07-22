@@ -84,4 +84,6 @@ Next, lets add the following columns to our table:
 
 Save index.html, refresh your web browser, and verify that you now have 4 columns on the empty table.
 
-#### <bz-service-call-boundary-event>
+#### `<bz-service-call-boundary-event>`
+
+In order to populate our table with dynamic data, we're going to need to run a script. We will invoke this script using a boundary `<bz-service-call-boundary-event>`.
