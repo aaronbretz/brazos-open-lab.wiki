@@ -62,7 +62,7 @@ Go ahead and save your index.html file, return to your browser and refresh [http
 * `global-search="false"` : This argument specifies whether to include a search bar to filter results by. Simply change to `global-search="true"` to enable the search bar.
 * `show-pagination="false"` : This argument specifies whether or not to paginate the tables, giving the user the option to have 5, 10, or 25 rows per page.
 
-Next, lets add the following columns to the table:
+Next, lets add the following columns to our table:
 ``` HTML
 <bz-table  tabledata="events" global-search="false" show-pagination="true">
     <bz-column title="Location">
