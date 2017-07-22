@@ -27,3 +27,16 @@ BrazosOpen was designed to be process engine agnostic, meaning it can be used on
 ```abretz-2:~ abretz$ mvn clean install spring-boot:run```
 
 5) Open web browser and go [http://localhost:8080/brazos/index.html](http://localhost:8080/brazos/index.html)
+
+6) Validate you have a webpage that looks similar to the image below
+
+
+## Part 2: Build interface to display a band's tour dates and locations
+
+### <bz-table>
+First we will add our table with some standard row/column formatting around it. Paste the following line at the after the the opening `<bz-template>` tag
+`<bz-row>
+    <bz-table  tabledata="events" global-search="false" show-pagination="false">
+    </bz-table>
+</bz-row>`
+
