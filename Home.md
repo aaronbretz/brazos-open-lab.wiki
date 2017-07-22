@@ -12,6 +12,8 @@ BrazosOpen was designed to be process engine agnostic, meaning it can be used on
 1) If you haven't done so already, open your terminal or command line interface, and navigate to your root directory
 
 ```cd ~/```
+
+
 2) Clone this project locally
 
 ```abretz-2:~ abretz$ git clone https://github.com/aaronbretz/brazos-open-lab```
