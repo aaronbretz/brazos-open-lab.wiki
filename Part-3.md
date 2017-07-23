@@ -14,7 +14,7 @@ We'll first do this by point running the test.groovy script, which is provided i
 However, if you open the test.groovy file in your text editor, you can see this data isn't dynamic at all.
 
 Create a new file in the /src/main/resources directory called getEvents.groovy and add the following code:
-
+#
 ``` Groovy
 import groovy.json.JsonSlurper
 
