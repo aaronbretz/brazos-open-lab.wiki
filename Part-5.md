@@ -27,7 +27,7 @@ println(input)
 
 Save the changed files and refresh index.html in the browser.
 
-There should be no data displayed, but go ahead and type something into the Artist Name input field and tab off. You should see the same data for Gary Clark Jr. displayed now. Check the terminal or command prompt and check that your input string was printed here.
+There should be no data displayed, so go ahead and type something into the Artist Name input field and tab off. You should now see the same data for Gary Clark Jr. displayed. Check the terminal or command prompt and check that your input string was printed here.
 
 Update the web request by replacing the hard coded 'gary%20clark%20jr' value with our var `input` inside getEvents.groovy. You should end up with the following:
 ``` Groovy
@@ -43,4 +43,4 @@ Save and return to index.hmtl, first refreshing, then typing a current band tour
 
 You should now see results for the band searched. Next, we will only search on a button click.
 
-Go to [Part 6](https://github.com/aaronbretz/brazos-open-lab/wiki/Part-5).
+Go to [Part 6](https://github.com/aaronbretz/brazos-open-lab/wiki/Part-6).
