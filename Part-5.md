@@ -29,7 +29,7 @@ Save the changed files and refresh index.html in the browser.
 
 There should be no data displayed, but go ahead and type something into the Artist Name input field and tab off. You should see the same data for Gary Clark Jr. displayed now. Check the terminal or command prompt and check that your input string was printed here.
 
-Update the web request by replacing the hard coded 'gary%20clark%20jr' with our var `input`(string var) inside getEvents.groovy. You should end up with the following:
+Update the web request by replacing the hard coded 'gary%20clark%20jr' value with our var `input` inside getEvents.groovy. You should end up with the following:
 ``` Groovy
 import groovy.json.JsonSlurper
 
