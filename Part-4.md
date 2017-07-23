@@ -1,4 +1,4 @@
-# Binding data to `<bz-table>`
+# Binding data to a table
 Remember our `output="events"` for the `<bz-service-call-boundary-event>`? And remember how we used `tabledata="events"` as a configuration option in our `<bz-table>`? 
 
 To bind data to our `<bz-table>`, we must use the {{<var_name>}} convention inside the HTML tags we want the value. With a `<bz-table>`, our data coming from `tabledata="events"` will use the `entity` root.
