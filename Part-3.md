@@ -1,6 +1,4 @@
-# Instructions
-
-## Part 3: Get data from script
+# Get data from script
 
 #### `<bz-service-call-boundary-event>`
 
