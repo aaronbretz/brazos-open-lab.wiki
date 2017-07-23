@@ -20,5 +20,6 @@ import groovy.json.JsonSlurper
 
 def jsonSlurper = new JsonSlurper();
 def output = jsonSlurper.parseText( new URL("https://rest.bandsintown.com/artists/gary%20clark%20jr/events?app_id=drivenLab").getText());
+println(output);
 return output;
 ```
