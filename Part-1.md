@@ -1,4 +1,4 @@
-# Install all dependencies and validate app deployment.
+# Install dependencies and deploy
 
 1) If you haven't done so already, open your terminal or command line interface, and navigate to your root directory
 
