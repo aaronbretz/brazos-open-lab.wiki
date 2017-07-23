@@ -41,6 +41,6 @@ return output;
 
 Save and return to index.hmtl, first refreshing, then typing a current band touring (ex: Foo Fighters) and tab off.
 
-You should now see results for the band you search. Next, we will only search on a button click.
+You should now see results for the band searched. Next, we will only search on a button click.
 
 Go to [Part 6](https://github.com/aaronbretz/brazos-open-lab/wiki/Part-5).
