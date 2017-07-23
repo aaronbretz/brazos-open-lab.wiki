@@ -26,4 +26,4 @@ Your columns table should eventually look like this:
 ```
 Save the changes and refresh the browser. You should now see data on you `<bz-table>`.
 
-~Note:~ We are using Angular's [date formatting](https://docs.angularjs.org/api/ng/filter/date) for the date and Font Awesome to produce our [ticket icon](http://fontawesome.io/icon/ticket/).
+_Note:_ We are using Angular's [date formatting](https://docs.angularjs.org/api/ng/filter/date) for the date and Font Awesome to produce our [ticket icon](http://fontawesome.io/icon/ticket/).
