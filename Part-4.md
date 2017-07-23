@@ -27,3 +27,7 @@ Your columns table should eventually look like this:
 Save the changes and refresh the browser. You should now see data on you `<bz-table>`.
 
 _Note:_ We are using Angular's [date formatting](https://docs.angularjs.org/api/ng/filter/date) for the date and Font Awesome to produce our [ticket icon](http://fontawesome.io/icon/ticket/).
+
+Next, we'll add an input for the artist to search by.
+
+Continue to [Part 5](https://github.com/aaronbretz/brazos-open-lab/wiki/Part-4)
