@@ -1,6 +1,6 @@
 # Install dependencies and deploy
 
-1) If you haven't done so already, open your terminal or command line interface, and navigate to your root directory
+1) Open a terminal or command prompt shell, and navigate to your root directory
 
 ```cd ~/```
 
@@ -17,7 +17,7 @@
 
 ```abretz-2:~ abretz$ mvn clean install spring-boot:run```
 
-5) Open web browser and go [http://localhost:8080/brazos/index.html](http://localhost:8080/brazos/index.html)
+5) Open web browser to [http://localhost:8080/brazos/index.html](http://localhost:8080/brazos/index.html)
 
 6) Validate you have a webpage that looks similar to the image below
 
