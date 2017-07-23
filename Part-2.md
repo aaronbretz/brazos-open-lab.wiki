@@ -1,6 +1,4 @@
-# Instructions
-
-## Part 2: Build interface to display a band's tour dates and locations
+# Build interface to display a band's tour dates and locations
 
 #### `<bz-table>`
 Navigate to index.html file located in the /src/main/resources through a file browser and open it in your text editor or IDE.
