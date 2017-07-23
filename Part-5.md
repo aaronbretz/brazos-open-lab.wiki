@@ -9,6 +9,7 @@ Add the following code inside the `<bz-template>`, right above the `<bz-table>`:
         </bz-input>
     </bz-col>
 </bz-row>
+```
 
 Now add an input to the `<bz-service-call-boundary-event>` so that our boundary event looks like this:
 ``` HTML
