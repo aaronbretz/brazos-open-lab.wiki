@@ -52,3 +52,5 @@ Next, lets add the following columns to our table:
 ```
 
 Save index.html, refresh your web browser, and verify that you now have 4 columns on the empty table.
+
+Go to [Part 3](https://github.com/aaronbretz/brazos-open-lab/wiki/Part-3).
