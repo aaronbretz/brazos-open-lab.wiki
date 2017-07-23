@@ -1,7 +1,7 @@
 # Configure a table
 
 #### `<bz-table>`
-Navigate to index.html file located in the /src/main/resources through a file browser and open it in your text editor or IDE.
+Navigate to index.html file located in the /src/main/resources directory and open it in your text editor or IDE.
 
 First we will add our table with some standard row/column formatting around it. Paste the following lines after the the opening `<bz-template>` tag:
 
@@ -11,7 +11,7 @@ First we will add our table with some standard row/column formatting around it. 
     </bz-table>
 </bz-row>
 ```
-So that your index.html file looks like this:
+Your HTML file should now have this inside the `<bz-template>`:
 
 ``` HTML
 <bz-template bz-title="BrazosOpen"
@@ -25,13 +25,13 @@ So that your index.html file looks like this:
 </bz-template>
 ```
 
-Go ahead and save your index.html file, return to your browser and refresh [http://localhost:8080/brazos/index.html](http://localhost:8080/brazos/index.html). You should see a blank table with no columns. Before we add columns, read through the explanation for each of the options added to the `<bz-table>` control.
+Go ahead and save your index.html file, return to your browser and refresh [http://localhost:8080/brazos/index.html](http://localhost:8080/brazos/index.html). You should see a blank table with no columns. Before we can add columns, it's important to understand the configuration options used in our `<bz-table>`.
 
-* `tabledata="events"` : The table will be bound to an array of JSON objects, which will be returned from a boundary event, which we will create shortly.
+* `tabledata="events"` : The table will be bound to an array of JSON objects, which will be returned from a boundary event that we will create in Part 3.
 * `global-search="false"` : This argument specifies whether to include a search bar to filter results by. Simply change to `global-search="true"` to enable the search bar.
-* `show-pagination="false"` : This argument specifies whether or not to paginate the tables, giving the user the option to have 5, 10, or 25 rows per page.
+* `show-pagination="false"` : This argument specifies whether or not to paginate the tables, displaying an option of 5, 10, or 25 rows per page in the browser.
 
-Next, lets add the following columns to our table:
+Next, add these columns to our table:
 ``` HTML
 <bz-table  tabledata="events" global-search="false" show-pagination="true">
     <bz-column title="Location">
