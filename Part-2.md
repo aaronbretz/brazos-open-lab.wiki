@@ -1,7 +1,7 @@
 # Configure a table
 
 #### `<bz-table>`
-Navigate to index.html file located in the /src/main/resources directory and open it in your text editor or IDE.
+Navigate to index.html file located in the /src/main/resources directory, opening it in your text editor or IDE.
 
 First we will add our table with some standard row/column formatting around it. Paste the following lines after the the opening `<bz-template>` tag:
 
@@ -25,7 +25,9 @@ Your HTML file should now have this inside the `<bz-template>`:
 </bz-template>
 ```
 
-Go ahead and save your index.html file, return to your browser and refresh [http://localhost:8080/brazos/index.html](http://localhost:8080/brazos/index.html). You should see a blank table with no columns. Before we can add columns, it's important to understand the configuration options used in our `<bz-table>`.
+Go ahead and save your index.html file, return to your browser and refresh [http://localhost:8080/brazos/index.html](http://localhost:8080/brazos/index.html). You should see a blank table with no columns. 
+
+Before we can add columns, it's important to take a moment to understand the configuration options used in our `<bz-table>`.
 
 * `tabledata="events"` : The table will be bound to an array of JSON objects, which will be returned from a boundary event that we will create in Part 3.
 * `global-search="false"` : This argument specifies whether to include a search bar to filter results by. Simply change to `global-search="true"` to enable the search bar.
