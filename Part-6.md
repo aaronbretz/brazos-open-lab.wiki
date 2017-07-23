@@ -23,4 +23,4 @@ Lastly, update the `<bz-service-call-boundary-event>` to include this configurat
 
 Save, refresh your index.html in the browser, and test your screen by typing a band name and clicking Search.
 
-Go ahead and pat yourself on the back for completing this demo!
+Go ahead and pat yourself on the back for completing this lab!
