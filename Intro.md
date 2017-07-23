@@ -1,5 +1,5 @@
 # README.md
-If you haven't done so already, make sure you system fulfills the [requirements](https://github.com/aaronbretz/brazos-open-lab).
+If you haven't done so already, make sure your system fulfills the [requirements](https://github.com/aaronbretz/brazos-open-lab).
 
 # Background
 BrazosOpen is an Open Source UI framework built on Angular JS v1.?.? The look and feel is based on the same responsive [Bootstrap](http://getbootstrap.com/) adaptation as Brazos UI for IBM BPM that most BP3 customers have come to know and love. 
