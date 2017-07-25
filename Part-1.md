@@ -11,11 +11,13 @@ cd driven2017
 
 ```abretz-2:~ abretz$ git clone https://github.com/aaronbretz/brazos-open-lab.git```
 
-(if you don't have git installed, you can just download the zip file from the [main page](https://github.com/aaronbretz/brazos-open-lab))
+(if you don't have git installed, you can just download the zip file from the [main page](https://github.com/aaronbretz/brazos-open-lab) and extract into the directory you created)
 
 3) Start the Docker Image
 
-```docker-compose up```
+```
+cd brazos-open-lab
+docker-compose up```
 
 4) Open web browser to [http://localhost:8080/brazos/index.html](http://localhost:8080/brazos/index.html)
 
