@@ -17,7 +17,8 @@ cd driven2017
 
 ```
 cd brazos-open-lab
-docker-compose up```
+docker-compose up
+```
 
 4) Open web browser to [http://localhost:8080/brazos/index.html](http://localhost:8080/brazos/index.html)
 
