@@ -12,7 +12,7 @@ We'll first do this by point running the test.groovy script.
 </bz-broker-def>
 ```
 
-Here is the test.groovy script for your reference. As you can see, we will make a call to [bandsintown.com](https://news.bandsintown.com/home) searching for Gar Clark Jr and return a JSON object for his upcoming events.
+Here is the test.groovy script for your reference (you don't need to do anything with this, it's already provided). The script will make a call to [bandsintown.com](https://news.bandsintown.com/home), searching for Gary Clark Jr and return a JSON object for his upcoming events.
 
 ``` Groovy
 import groovy.json.JsonSlurper
