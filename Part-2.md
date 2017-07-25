@@ -34,7 +34,7 @@ Before we can add columns, it's important to take a moment to understand the con
 
 Next, add these columns to our table:
 ``` HTML
-<bz-table tabledata="events" global-search="false" show-pagination="true">
+<bz-table tabledata="events" global-search="false" show-pagination="false">
     <bz-column title="Location">
          <span></span>
     </bz-column>
