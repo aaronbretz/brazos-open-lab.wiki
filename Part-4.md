@@ -10,7 +10,7 @@ To see what our JSON object looks like, go back to the terminal or command promp
 
 Your columns table should eventually look like this:
 ``` HTML
-<bz-table  tabledata="events" global-search="false" show-pagination="true">
+<bz-table  tabledata="events" global-search="false" show-pagination="false">
     <bz-column title="Location" sort="venue.city">
         <span>{{entity.venue.city}}, {{entity.venue.country}}</span>
     </bz-column>
