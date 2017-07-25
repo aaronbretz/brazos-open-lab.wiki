@@ -23,20 +23,8 @@ By adding an input, this will wait to call the boundary event until a change to 
 
 Save the changed files and refresh index.html in the browser.
 
-There should be no data displayed, so go ahead and type something into the Artist Name input field and tab off. You should now see the same data for Gary Clark Jr. displayed. Check the terminal or command prompt and check that your input string was printed here.
+There should be no data displayed, so go ahead and type an artitst into the Artist Name input field and tab off. You should now see the same data for the band you entered (provided that they are currently touring). You terminal shell should contain the output of the request, so if you get no results, verify that nothing was returned to the terminal. Alternatively, search 'Foo Fighters' and you should see some data.
 
-Update the web request by replacing the hard coded 'gary%20clark%20jr' value with our var `input` inside getEvents.groovy. You should end up with the following:
-``` Groovy
-import groovy.json.JsonSlurper
-
-def jsonSlurper = new JsonSlurper();
-def output = jsonSlurper.parseText( new URL("https://rest.bandsintown.com/artists/"+input+"/events?app_id=drivenLab").getText())
-println(output);
-return output;
-```
-
-Save and return to index.hmtl, first refreshing, then typing a current band touring (ex: Foo Fighters) and tab off.
-
-You should now see results for the band searched. Next, we will only search on a button click.
+Next, we will only search on a button click.
 
 Go to [Part 6](https://github.com/aaronbretz/brazos-open-lab/wiki/Part-6).
