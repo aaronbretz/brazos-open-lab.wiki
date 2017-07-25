@@ -20,10 +20,6 @@ Now add an input to the `<bz-service-call-boundary-event>` so that our boundary 
 
 By adding an input, this will wait to call the boundary event until a change to the input of `"data.bandName"` is detected. 
 
-Go to your getEvents.groovy file and add the following line to line #2:
-``` Groovy
-println(input)
-```
 
 Save the changed files and refresh index.html in the browser.
 
