@@ -23,6 +23,7 @@ docker-compose up
 4) Open web browser to [http://localhost:8080/brazos/index.html](http://localhost:8080/brazos/index.html)
 
 5) Validate you have a webpage that looks similar to the image below
+[](https://github.com/aaronbretz/brazos-open-lab/part1.png)
 
 6) Open the index.html in the current directory with your text editor of choice
 
