@@ -4,16 +4,15 @@
 
 In order to populate our table with dynamic data, we're going to need to run a script. We will invoke this script using `<bz-service-call-boundary-event>` inside our `<bz-broker-def>` tag.
 
-We'll first do this by point running the test.groovy script, which is provided in the /src/main/resources folder. 
+We'll first do this by point running the test.groovy script.
 
 ``` HTML
 <bz-broker-def instance-id="0" task-id="0" >
     <bz-service-call-boundary-event output="events" script="test.groovy"></bz-service-call-boundary-event>
 </bz-broker-def>
 ```
-However, if you open the test.groovy file in your text editor, you can see this data isn't dynamic at all.
 
-Create a new file in the /src/main/resources directory called getEvents.groovy and add the following code:
+Here is the test.groovy script for your reference. As you can see, we will make a call to [bandsintown.com](https://news.bandsintown.com/home) searching for Gar Clark Jr and return a JSON object for his upcoming events.
 
 ``` Groovy
 import groovy.json.JsonSlurper
@@ -23,8 +22,6 @@ def output = jsonSlurper.parseText( new URL("https://rest.bandsintown.com/artist
 println(output);
 return output;
 ```
-
-This will simply return a list JSON objects to our calling boundary event for all upcoming events for the artist Gary Clark Junior.
 
 Make sure to save all changes and refresh your index.html file in the browser.
 
