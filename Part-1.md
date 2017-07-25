@@ -24,6 +24,6 @@ docker-compose up
 
 5) Validate you have a webpage that looks similar to the image below
 
-6) Open the index.html in your text editor of choice
+6) Open the index.html in the current directory with your text editor of choice
 
 Continue to [Part 2](https://github.com/aaronbretz/brazos-open-lab/wiki/Part-2)
